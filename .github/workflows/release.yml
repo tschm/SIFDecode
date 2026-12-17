@@ -9,7 +9,7 @@ permissions:
 
 jobs:
   release:
-    uses: tschm/ralna-ci/.github/workflows/release-binarybuilder.yml@v1
+    uses: tschm/ralna-ci/.github/workflows/release-binarybuilder.yml@v1.0.1
     permissions:
       contents: write   # create the GitHub release
     with:

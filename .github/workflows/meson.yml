@@ -15,7 +15,7 @@ permissions:
 
 jobs:
   build:
-    uses: tschm/ralna-ci/.github/workflows/meson.yml@v1
+    uses: tschm/ralna-ci/.github/workflows/meson.yml@v1.0.1
     with:
       package: SIFDecode
       python-version: '3.11'
